@@ -36,7 +36,7 @@ export default function Home() {
             <div className="intro-copy">
               <h1 id="name" data-testid="text-name">Matius Robert</h1>
               <div className="intro-description">
-                <p className="bio" data-testid="text-position">Hello! I’m a PhD candidate at <span data-testid="text-institution">Duke-NUS Medical School in Singapore</span>, working in metabolic research.</p>
+                <p className="bio" data-testid="text-position">PhD candidate at <span data-testid="text-institution">Duke-NUS medical school in Singapore</span>, working in metabolic research.</p>
               </div>
             </div>
           </section>
