@@ -13,7 +13,7 @@ export default function Home() {
 
   const revealEmail = () => {
     // Obfuscation discourages basic scrapers; it is not a privacy guarantee.
-    setEmail(atob("bS5yb2JlcnRAdS5kdWtlLm51cy5lZHU="));
+    setEmail(atob("bXJvYmVydEB1LmR1a2UubnVzLmVkdQ=="));
   };
 
   return (
